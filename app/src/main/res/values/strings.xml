@@ -36,4 +36,6 @@
     <string name="gear">Gear</string>
     <string name="wave">Wave</string>
     <string name="libs_used">Used libraries</string>
+    <string name="current_default">Current default screen:</string>
+    <string name="change_default">Change default screen: </string>
 </resources>

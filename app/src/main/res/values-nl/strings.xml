@@ -17,6 +17,9 @@
     <string name="settings_lang">Taal</string>
     <string name="settings_lang_sub">Wijzig de app-taal</string>
     <string name="gear">Uitrusting</string>
+    <string name="current_default">Huidig standaardscherm:</string>
+    <string name="change_default">Standaardscherm wijzigen: </string>
+
 
     <string name="wave">Golf</string>
     <string name="libs_used">Gebruikte bibliotheken</string>

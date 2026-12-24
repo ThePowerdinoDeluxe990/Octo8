@@ -20,4 +20,6 @@
 
     <string name="wave">Welle</string>
     <string name="libs_used">Verwendete Bibliotheken</string>
+    <string name="current_default">Aktueller Standardbildschirm:</string>
+    <string name="change_default">Standardbildschirm ändern: </string>
 </resources>

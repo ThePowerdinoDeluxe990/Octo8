@@ -12,10 +12,13 @@ import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
+import com.powerdino.splatoon3_companion.R
 import com.powerdino.splatoon3_companion.data.lists.SalmonRunStageImage
 import com.powerdino.splatoon3_companion.model.salmon_run.Salmon
 import com.powerdino.splatoon3_companion.model.salmon_run.resources.SalmonResources
+import com.powerdino.splatoon3_companion.ui.composables.EmptyApi
 import com.powerdino.splatoon3_companion.ui.composables.ModesAndBosses
 import com.powerdino.splatoon3_companion.ui.composables.SchedulesTimeComposables
 import com.powerdino.splatoon3_companion.ui.composables.TextSchedule
@@ -26,7 +29,7 @@ fun BigRun(
     salmonSchedule: Salmon,
     salmonResources: SalmonResources
 ){
-    if(!salmonSchedule.bigRun.isEmpty()){
+    if(salmonSchedule.bigRun.isNotEmpty()){
         Column() {
             LazyColumn() {
                 itemsIndexed(salmonSchedule.bigRun) { index, items ->
@@ -86,5 +89,9 @@ fun BigRun(
                 }
             }
         }
+    }else{
+        EmptyApi(
+            stringResource(R.string.no_general)
+        )
     }
 }

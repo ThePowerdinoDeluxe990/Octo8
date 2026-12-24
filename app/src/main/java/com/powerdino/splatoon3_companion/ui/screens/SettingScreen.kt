@@ -94,30 +94,19 @@ fun SettingScreen(
                 leadingContent = null,
                 trailingContent = null,
                 overlineContent = null,
-                supportingContent = null,
+                supportingContent = {
+                    Text(stringResource(R.string.current_default)+" "+ stringResource(screensOptions[uiState.screenLocation]))
+                },
                 colors = ListItemDefaults.colors(),
                 elevation = ListItemDefaults.elevation(ListItemDefaults.Elevation),
                 content = {
-                    Text("Change default screen")
+                    Text(stringResource(R.string.change_default))
                 },
             )
             ExposedDropdownMenuBox(
                 expanded = expanded,
                 onExpandedChange = { expanded = !expanded }
             ) {
-
-                TextField(
-                    value = uiState.screenLocation.toString(),
-                    onValueChange = {},
-                    readOnly = true,
-                    trailingIcon = {
-                        ExposedDropdownMenuDefaults.TrailingIcon(expanded = expanded)
-                    },
-                    colors = ExposedDropdownMenuDefaults.textFieldColors(),
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .menuAnchor(ExposedDropdownMenuAnchorType.PrimaryNotEditable)
-                )
                 DropdownMenu(expanded = expanded, onDismissRequest = { expanded = false }) {
                     screensOptions.forEachIndexed { index, i ->
                         DropdownMenuItem(
@@ -129,7 +118,7 @@ fun SettingScreen(
                         )
                     }
                 }
-                }
+            }
 
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
                 ListItem(
@@ -151,15 +140,15 @@ fun SettingScreen(
                     colors = ListItemDefaults.colors(),
                     elevation = ListItemDefaults.elevation(ListItemDefaults.Elevation),
                     content = {
-                                        Text(stringResource(R.string.settings_lang))
-                                    },
+                        Text(stringResource(R.string.settings_lang))
+                    },
                 )
             }
 
             ListItem(
                 modifier = Modifier.clickable(onClick = {
-                                backStack.add(Aboutscreen)
-                            }),
+                    backStack.add(Aboutscreen)
+                }),
                 leadingContent = null,
                 trailingContent = null,
                 overlineContent = null,
@@ -168,7 +157,7 @@ fun SettingScreen(
                 elevation = ListItemDefaults.elevation(ListItemDefaults.Elevation),
                 content = {
                                 Text(stringResource(R.string.menu_about))
-                            },
+                },
             )
         }
     }

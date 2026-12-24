@@ -21,4 +21,7 @@
 
     <string name="wave">Vague</string>
     <string name="gear">l\' équipement</string>
+    <string name="current_default">Écran par défaut actuel :</string>
+    <string name="change_default">Modifier l\'écran par défaut :</string>
+
 </resources>

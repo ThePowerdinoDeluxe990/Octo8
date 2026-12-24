@@ -1,5 +1,4 @@
 package com.powerdino.splatoon3_companion.widgets
-
 import android.content.Context
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.unit.Dp
@@ -29,7 +28,6 @@ fun WidgetRegular(
     height:Dp,
     context: Context
 ){
-
     maps.forEachIndexed { index, items ->
         if (index < 2) {
             val currentTime: String =
@@ -37,7 +35,6 @@ fun WidgetRegular(
                     items.startTime,
                     context
                 )
-
             Column {
                 Row(
                     modifier = GlanceModifier.padding(

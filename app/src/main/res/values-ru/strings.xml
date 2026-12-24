@@ -18,6 +18,8 @@
     <string name="settings_lang">Язык</string>
     <string name="settings_lang_sub">Изменить язык приложения</string>
     <string name="gear">Одежда</string>
+    <string name="current_default">Текущий экран по умолчанию:</string>
+    <string name="change_default">Изменить экран по умолчанию: </string>
 
     <string name="wave">Волна</string>
     <string name="libs_used">Используемые библиотеки</string>

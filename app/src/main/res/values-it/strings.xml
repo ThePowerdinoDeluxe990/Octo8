@@ -21,4 +21,7 @@
     <string name="settings_lang">Lingua</string>
     <string name="settings_lang_sub">Cambia la lingua dell\'app</string>
     <string name="gear">il equipaggiamento</string>
+
+    <string name="current_default">Schermata predefinita attuale: </string>
+    <string name="change_default">Cambia schermata predefinita: </string>
 </resources>

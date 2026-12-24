@@ -92,22 +92,22 @@ fun Eggstra(
             LazyRow(
                 horizontalArrangement = Arrangement.Start,
                 modifier = Modifier.fillMaxWidth()
-                    .padding(12.dp)
+                    .padding(start =12.dp, top=12.dp)
             ) {
                 itemsIndexed(eggstraSchedule.waves) { index,  it ->
 
 
-                    Card (
-                        colors = CardDefaults.cardColors(
-                            containerColor = MaterialTheme.colorScheme.surfaceVariant,
-                        ),
-                        modifier = Modifier.padding(4.dp)
-                    ) {
-                        Column(
-                            modifier = Modifier.padding(
-                                12.dp
-                            )
+                        Card (
+                            colors = CardDefaults.cardColors(
+                                containerColor = MaterialTheme.colorScheme.surfaceVariant,
+                            ),
+                            modifier = Modifier.padding(4.dp)
                         ) {
+                            Column(
+                                modifier = Modifier.padding(
+                                    12.dp
+                                )
+                            ) {
                             Text(
                                 stringResource(R.string.wave) + " " + (index + 1).toString(),
                                 fontWeight = FontWeight.SemiBold,
@@ -129,6 +129,30 @@ fun Eggstra(
                     }
                 }
             }
+            /*
+            Row(
+                horizontalArrangement = Arrangement.Start,
+                modifier = Modifier.fillMaxWidth()
+                    .padding(start =12.dp, top=12.dp)
+            ) {
+                Card (
+                    colors = CardDefaults.cardColors(
+                        containerColor = MaterialTheme.colorScheme.surfaceVariant,
+                    ),
+                    modifier = Modifier.padding(4.dp)
+                ) {
+                    Column(
+                        modifier = Modifier.padding(
+                            12.dp
+                        )
+                    ) {
+
+                    }
+
+                }
+            }
+
+             */
             Spacer(
                 modifier = Modifier.padding(12.dp)
             )

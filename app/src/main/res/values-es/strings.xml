@@ -21,4 +21,6 @@
 
     <string name="wave">Ola</string>
     <string name="libs_used">Librerias utilizadas</string>
+    <string name="current_default">Pantalla predeterminada actual:</string>
+    <string name="change_default">Cambiar pantalla predeterminada: </string>
 </resources>
